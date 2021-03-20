@@ -12,7 +12,7 @@ In order to get the keys, the `void UserInput::loopReadInput()` function member 
 
 While the `ui` thread is alive, every (wanted) key is stored in a queue and one may get the first Key from that queue calling `Key UserInput::popKey()'. This `popKey()` member function is thread-safe and can be called from a loop, observing if the queue is empty with the `bool UserInput::isEmpty()`.
 
-Example:
+## Example:
 
 ``` c++
 int main() {
